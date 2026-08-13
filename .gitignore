@@ -1,0 +1,12 @@
+# Quartus compilation output and temporary files
+/db/
+/incremental_db/
+/output_files/
+/simulation/
+*.qws
+*.mif
+*.qdf
+*.bak
+*.rpt
+*.smsg
+*.summary
